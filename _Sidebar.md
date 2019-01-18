@@ -13,7 +13,7 @@
 - [[Competence|ddcc]]
 - [[Period|pred]]
 </details>
-
+<br>
 <details>
 <summary>
 [[Modules|dsasd]]
@@ -24,6 +24,7 @@
 - [[Competence Module|ddcc]]
 - [[Period Module|pred]]
 </details>
+<br>
 <details>
 <summary>
 [[Models|dsdsa]]
@@ -35,6 +36,7 @@
 - [[Period|pred]]
 - [[Card|card]]
 </details>
+<br>
 <details>
 <summary>
 [[Custom components|asdass]]
