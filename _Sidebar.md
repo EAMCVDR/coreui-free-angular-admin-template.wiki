@@ -12,8 +12,8 @@
 - [[Factor|fdf]]
 - [[Competence|ddcc]]
 - [[Period|pred]]
-</details>
 <br>
+</details>
 <details>
 <summary>
 [[Modules|dsasd]]
@@ -23,8 +23,8 @@
 - [[Factor Module|fdf]]
 - [[Competence Module|ddcc]]
 - [[Period Module|pred]]
-</details>
 <br>
+</details>
 <details>
 <summary>
 [[Models|dsdsa]]
@@ -35,8 +35,8 @@
 - [[Competence|ddcc]]
 - [[Period|pred]]
 - [[Card|card]]
-</details>
 <br>
+</details>
 <details>
 <summary>
 [[Custom components|asdass]]
